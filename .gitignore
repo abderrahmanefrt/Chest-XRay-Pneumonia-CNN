@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dataset (trop volumineux pour Git)
+data/
+
+# Modèles et résultats générés
+models/
+results/
